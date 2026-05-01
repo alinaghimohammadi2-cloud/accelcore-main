@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "accelcore",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/edge/core" }
+  ],
+  "trailingSlash": false
+}

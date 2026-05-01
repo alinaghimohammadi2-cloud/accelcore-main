@@ -1,0 +1,7 @@
+{
+  "name": "accelcore",
+  "version": "3.1.0",
+  "description": "Connection management service",
+  "private": true,
+  "license": "MIT"
+}
